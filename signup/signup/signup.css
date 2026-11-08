@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    background-color: rgb(128, 86, 63);
+}
+
+#form-container {
+    width: 500px;
+    margin: 40px auto;
+    background-color: white;
+    border: 5px solid rgb(123, 123, 214);
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+}
+#signUpForm {
+    padding: 20px;
+}
+ h1 {
+    font-size: 25px;
+    color: white;
+ }
+ h2 {
+    font-size: 25px;
+    color: rgba(0, 0, 0, 0.444);
+ }
+
+ label {
+    display: incline-block;
+    margin: 8px;
+ }
+
+ input {
+    padding: 7px;
+    margin: 5px;
+ }
+
+ input[type="text"]
+ input[type="password"]
+ input[type="email"] {
+    width: 200px;
+ }
+
+ button {
+    background-color: rgb(123, 123, 214);
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+ }
+
+ button:hover {
+    background-color: #195885;
+ }
+ #output {
+    padding: 10px;
+ }
+
+ nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgba(0, 0, 0, 0.444);
+ }
+
+ nav a {
+    color: white;
+    padding: 15px 5px;
+    text-decoration: none;
+    font-size: 12px;
+ }
+ #formContainer img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+ }
+ #scripturePictures {
+    text-align: center;
+    padding: 20px;
+ }
+ #scripturePictures img {
+    width: 150px;
+    height: 120px;
+    object-fit: cover;
+    margin: 8px;
+    border-radius: 8px;
+    display: inline-block;
+ }
